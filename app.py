@@ -62,6 +62,15 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+# CSS — reduzir fonte dos cards/métricas do dashboard
+st.markdown("""
+<style>
+[data-testid="stMetricLabel"] { font-size: 12px !important; }
+[data-testid="stMetricValue"] { font-size: 12px !important; }
+[data-testid="stMetricDelta"] { font-size: 12px !important; }
+</style>
+""", unsafe_allow_html=True)
+
 # ---------------------------------------------------------------------------
 # Sidebar
 # ---------------------------------------------------------------------------
